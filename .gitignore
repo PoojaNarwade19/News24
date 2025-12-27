@@ -1,0 +1,17 @@
+# Maven
+target/
+*.log
+
+# Node (if frontend later added)
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# AEM
+crx-quickstart/

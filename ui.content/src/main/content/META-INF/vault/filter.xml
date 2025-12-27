@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/news24" mode="merge"/>
+    <filter root="/content/news24" mode="merge"/>
+    <filter root="/content/dam/news24/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/news24" mode="merge"/>
+</workspaceFilter>
